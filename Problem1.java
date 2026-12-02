@@ -60,11 +60,14 @@ public class Problem1 {
             System.out.println("Type the command to run the project: ");
             String command = scanner.nextLine().strip();
             readme.setCommand(command);
-        }
-
-        File readmeFile = new File("README.md");
+        
+        System.out.println("Type the file to save as name: ");
+        String name = scanner.nextLine();
+        
+        File readmeFile = new File(name);
         try (PrintWriter printWriter = new PrintWriter(readmeFile)) {
             printWriter.print(readme);
         }
+    }
     }
 }

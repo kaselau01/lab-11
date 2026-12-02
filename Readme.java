@@ -11,6 +11,8 @@ public class Readme {
     private String description;
     private List<String> requirements;
     private String command;
+    private String name;
+
 
     /**
      * Get the title of the readme.
@@ -19,6 +21,9 @@ public class Readme {
      */
     public String getTitle() {
         return title;
+    }
+     public String getname() {
+        return name;
     }
 
     /**
@@ -29,6 +34,11 @@ public class Readme {
     public void setTitle(String title) {
         this.title = title;
     }
+
+    public void setname(String name) {
+        this.name = name;
+    }
+
 
     /**
      * Get the description of the readme
@@ -115,6 +125,8 @@ public class Readme {
         }
         output += String.format("\n## Running:\n\nRun with the command `%s`",
                                         command);
+        output += String.format("# %s\n\n", name);
+
         return output;
     }
 }
